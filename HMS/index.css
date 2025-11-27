@@ -1,0 +1,178 @@
+nav {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Carousel Height */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Carousel Overlay Text */
+.carousel-caption-custom {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    animation: fadeSlideDown 1.5s ease-in-out;
+}
+
+@keyframes fadeSlideDown {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Doctor Cards Hover Effect */
+.doctor-card {
+    transition: 0.3s ease;
+    border-radius: 12px;
+}
+
+.doctor-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+.doctor-card img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px 0 0 12px;
+}
+
+.heading-3d {
+    font-size: 2.0rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 30px 0;
+    background: linear-gradient(45deg, #97caffff, #52d7f5ff, #88d2fdff);
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: 2px;
+    position: relative;
+    animation: glow 3s linear infinite;
+    transition: transform 0.4s ease;
+}
+
+/* Footer Styling */
+.footer {
+    background: #83b4ffff;
+    background: linear-gradient(135deg, #0d6efd, #0bbbd9);
+    color: white;
+    padding: 40px 0;
+    margin-top: 60px;
+    position: relative;
+}
+
+/* Floating animation */
+.footer .footer-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: inline-block;
+    animation: floatText 3s ease-in-out infinite;
+}
+
+@keyframes floatText {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.footer a {
+    color: #e3f6ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.footer .social-icons i {
+    font-size: 22px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.footer .social-icons i:hover {
+    transform: scale(1.2) rotate(8deg);
+    color: #fff;
+}
+
+/* Bottom strip */
+.footer-bottom {
+    margin-top: 25px;
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 14px;
+    opacity: 0.9;
+}
+/* Card Styling */
+.query-card {
+    background: white;
+    border: 2px solid #e3f2fd;
+    transition: 0.3s;
+}
+
+.query-card:hover {
+    transform: scale(1.02);
+    border-color: #0d6efd;
+}
+
+/* Heading Animation */
+.form-title {
+    font-weight: 800;
+    background: linear-gradient(45deg, #007bff, #00d0ff, #00ffb3);
+    -webkit-background-clip: text;
+    color: transparent;
+    /* animation: glowTitle 3s infinite ease-in-out; */
+}
+
+@keyframes glowTitle {
+    0% { text-shadow: 0 0 10px #00fff2; }
+    50% { text-shadow: 0 0 20px #00bbff; }
+    100% { text-shadow: 0 0 10px #00fff2; }
+}
+
+/* Input focus glow */
+.input-box:focus {
+    border-color: #0d6efd !important;
+    box-shadow: 0 0 10px rgba(13,110,253,0.4) !important;
+    transition: 0.3s;
+}
+
+/* Submit Button */
+.submit-btn {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 10px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(45deg, #0d6efd, #3ecbff);
+    box-shadow: 0 10px 20px rgba(0, 140, 255, 0.4);
+}
+
